@@ -1,0 +1,67 @@
+* {
+    /* Se resetean los margenes y padding de todos los elementos, se establece el box-sizing a border-box para que el padding y border se incluyan en el tamaño total del elemento, y se establece una fuente sans-serif para toda la pagina */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/* Estilos para el cuerpo de la pagina, se centra el contenido y se le da un fondo oscuro */
+body {
+    min-height: 100vh;
+    background-color: #090c31;
+    display: grid;
+    place-items: center;
+}
+/* Estilos para la calculadora, se le da un fondo oscuro, color blanco, un tamaño fijo, padding, bordes redondeados, y se establece un grid de 4 columnas con un gap entre los elementos */
+.calculadora {
+    background-color: #15173c;
+    color: white;
+    width: 350px;
+    max-width: 100%;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: .5rem;
+}
+/* Estilos para la pantalla de la calculadora, se le da un fondo oscuro, padding, un tamaño de fuente grande, alineacion a la derecha, bordes redondeados, un margen inferior, y una fuente monospace para que los numeros se vean mejor */
+.pantalla {
+    grid-column: 1 / -1;
+    background-color: #090c31;
+    padding: 1.5rem;
+    font-size: 2rem;
+    text-align: right;
+    border-radius: .5rem;
+    margin-bottom: 1rem;
+    font-family: monospace;
+    font-weight: 600;
+}
+/* Estilos para los botones de la calculadora, se les da un fondo oscuro, color blanco, sin bordes, padding, se les da un display flex para centrar el contenido, bordes redondeados, y un cursor pointer para indicar que son interactivos */
+.btn {
+    background-color: #15173c;;
+    color: white;
+    border: 0;
+    padding: 1.5rem .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #090c31;
+}
+
+#cero {
+    grid-column: span 2;
+}
+
+#igual {
+    grid-row: span 2;
+    background-color: #e6394a;
+}
+
+#igual:hover {
+    background-color: #e65766;
+}
